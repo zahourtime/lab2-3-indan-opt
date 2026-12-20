@@ -1,0 +1,55 @@
+{
+  "total_rows": 120,
+  "real_rows": 8,
+  "scenario_rows": 112,
+  "missing_values_total": 0,
+  "seed": 42,
+  "features": [
+    "license",
+    "audit",
+    "sla",
+    "api",
+    "mpc",
+    "multichain",
+    "policy",
+    "pqc"
+  ],
+  "target": "y_buy (1=buy, 0=hold/avoid)",
+  "verdict_counts_total": {
+    "buy": 53,
+    "avoid": 39,
+    "hold": 28
+  },
+  "y_buy_counts_total": {
+    "0": 67,
+    "1": 53
+  },
+  "split_counts": {
+    "train": {
+      "total": 96,
+      "real": 6,
+      "y_buy_1": 43,
+      "y_buy_0": 53
+    },
+    "test": {
+      "total": 24,
+      "real": 2,
+      "y_buy_1": 10,
+      "y_buy_0": 14
+    }
+  },
+  "archetype_counts": {
+    "licensed_custodian": 26,
+    "mpc_waas_no_license": 24,
+    "incident_degraded": 22,
+    "immature_experimental": 20,
+    "boundary_mixed": 20,
+    "indan_real_vendor": 8
+  },
+  "latent_generator_note": "Scenario labels are sampled probabilistically around a banking-resilience preference with Gaussian utility noise (sigma=0.22) so optimization and regularization remain non-trivial; parameters are NOT leaked to models.",
+  "portal_source_metadata": {
+    "portal_last_updated": "08.11.2026 18:41 (Live Ingestion Stream)",
+    "quadrant_threshold": 3.5,
+    "evidence_docs_count": 35
+  }
+}

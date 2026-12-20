@@ -1,0 +1,9 @@
+id,name,split,verdict_true,indan_exec,indan_vision,p_manual,p_learned_unconstr,p_naive_proj
+bitgo,BitGo,train,buy,4.9,4.4,0.969,0.959,0.9919
+fireblocks,Fireblocks,test,buy,4.8,4.7,0.9758,0.9525,0.9908
+coinbase-custody,Coinbase Custody,train,buy,4.7,3.9,0.9157,0.926,0.983
+anchorage,Anchorage Digital,train,buy,4.5,3.6,0.8399,0.8754,0.9674
+ledger-enterprise,Ledger Enterprise,train,buy,4.0,4.1,0.8389,0.732,0.9229
+komainu,Komainu,train,buy,3.9,3.5,0.637,0.5953,0.8466
+dfns,Dfns,test,hold,3.6,4.5,0.8253,0.5328,0.83
+fordefi,Fordefi,train,hold,3.4,4.6,0.822,0.4575,0.7861

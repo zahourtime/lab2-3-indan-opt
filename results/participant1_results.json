@@ -1,0 +1,765 @@
+{
+  "best_lambda": 0.3,
+  "scale": 3.0,
+  "lam_b": 0.0001,
+  "eps1": 1e-06,
+  "x0": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    -3.5
+  ],
+  "derivative_check_x0": {
+    "grad_max_abs_err": 9.500955577834702e-11,
+    "hess_max_abs_err": 8.064935386187244e-10
+  },
+  "convexity_x0": {
+    "is_positive_definite": true,
+    "leading_minors": [
+      16.573123411415008,
+      34.603686460458185,
+      35.41483295103726,
+      47.412535526224474,
+      70.70738900177052,
+      63.509637192191555,
+      41.337862776915884,
+      38.11158341018317,
+      0.42586386614085886
+    ],
+    "eigvals": [
+      0.011010738594420087,
+      0.454922237885521,
+      0.4712306341204115,
+      0.5715371917624003,
+      0.7200035324953679,
+      0.8455929838199143,
+      1.1438657304740798,
+      2.739235420483317,
+      165.47742543490017
+    ],
+    "lambda_min": 0.011010738594420087,
+    "lambda_max": 165.47742543490017,
+    "condition_number": 15028.730726452735
+  },
+  "convexity_opt": {
+    "is_positive_definite": true,
+    "leading_minors": [
+      15.622905758800337,
+      37.78395234351196,
+      34.97156300614996,
+      40.45558346275099,
+      40.3390202831339,
+      30.518397765563968,
+      17.965700879119417,
+      12.260172820472498,
+      0.11836193555894196
+    ],
+    "eigvals": [
+      0.009532689521318546,
+      0.4236154093179796,
+      0.46058045858994495,
+      0.5233725295559322,
+      0.6092526305890088,
+      0.6156049728957254,
+      0.9359487224880513,
+      2.104315815050203,
+      164.60609852475042
+    ],
+    "lambda_min": 0.009532689521318546,
+    "lambda_max": 164.60609852475042,
+    "condition_number": 17267.54009523037
+  },
+  "sklearn_max_abs_diff": 0.03404952847015963,
+  "scipy_reference": {
+    "method": "SciPy L-BFGS-B (reference)",
+    "theta": [
+      0.20599832585214659,
+      0.2397130668164842,
+      0.19730658252047062,
+      0.17195975618413048,
+      0.026384679203463532,
+      0.008367090157494345,
+      0.05388419476308742,
+      -0.024033061005327854,
+      -3.2445894610796944
+    ],
+    "f_val": 0.4449650209734872,
+    "grad_norm": 8.615700665038576e-08,
+    "iterations": 78,
+    "n_f_evals": 89,
+    "n_grad_evals": 89,
+    "n_hess_evals": 0,
+    "elapsed_sec": 0.0029504999984055758,
+    "converged": true
+  },
+  "f_star_unconstrained": 0.4449650209734846,
+  "theta_opt_unconstrained": [
+    0.20599888251207796,
+    0.2397132283622895,
+    0.19730646024907963,
+    0.17196015423510655,
+    0.0263851589645598,
+    0.008367302470332233,
+    0.053884435125976876,
+    -0.024032595346845577,
+    -3.244598573370138
+  ],
+  "theta_manual_indan": [
+    0.15,
+    0.125,
+    0.125,
+    0.1,
+    0.175,
+    0.125,
+    0.1,
+    0.1,
+    -3.5
+  ],
+  "sum_w_unconstrained": 0.879583026572577,
+  "min_w_unconstrained": -0.024032595346845577,
+  "methods": [
+    {
+      "method": "GD (const step, MO_7)",
+      "converged": false,
+      "stop_reason": "max_iter",
+      "iterations": 15000,
+      "n_f_evals": 15004,
+      "n_grad_evals": 15001,
+      "n_hess_evals": 0,
+      "elapsed_ms": 290.797,
+      "f_val": 0.4450220928137475,
+      "f_gap": 5.7071840262878926e-05,
+      "grad_norm": 0.0010373197453185134,
+      "dist_to_ref": 0.10973081809453457
+    },
+    {
+      "method": "Steepest Descent (MO_7 + MO_5)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 1949,
+      "n_f_evals": 73104,
+      "n_grad_evals": 1950,
+      "n_hess_evals": 0,
+      "elapsed_ms": 517.632,
+      "f_val": 0.4449650209901915,
+      "f_gap": 1.670685811916428e-11,
+      "grad_norm": 6.016091289059703e-07,
+      "dist_to_ref": 5.910230658310283e-05
+    },
+    {
+      "method": "Fletcher-Reeves CG (MO_8)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 42,
+      "n_f_evals": 1859,
+      "n_grad_evals": 43,
+      "n_hess_evals": 0,
+      "elapsed_ms": 13.134,
+      "f_val": 0.4449650209945294,
+      "f_gap": 2.1044777032130924e-11,
+      "grad_norm": 8.009042287077439e-07,
+      "dist_to_ref": 6.619977010721024e-05
+    },
+    {
+      "method": "Polak-Ribiere CG (MO_8)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 39,
+      "n_f_evals": 1709,
+      "n_grad_evals": 40,
+      "n_hess_evals": 0,
+      "elapsed_ms": 11.981,
+      "f_val": 0.4449650209757486,
+      "f_gap": 2.2639667918156192e-12,
+      "grad_norm": 8.839947862504182e-07,
+      "dist_to_ref": 1.9900257652067768e-05
+    },
+    {
+      "method": "DFP (MO_8)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 13,
+      "n_f_evals": 665,
+      "n_grad_evals": 14,
+      "n_hess_evals": 0,
+      "elapsed_ms": 4.775,
+      "f_val": 0.44496502097348956,
+      "f_gap": 4.9404924595819466e-15,
+      "grad_norm": 3.1462470614082544e-07,
+      "dist_to_ref": 3.3286584017010527e-07
+    },
+    {
+      "method": "Newton (MO_9)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 4,
+      "n_f_evals": 5,
+      "n_grad_evals": 5,
+      "n_hess_evals": 4,
+      "elapsed_ms": 0.36,
+      "f_val": 0.44496502097352997,
+      "f_gap": 4.5352610555937645e-14,
+      "grad_norm": 9.889710813472958e-07,
+      "dist_to_ref": 1.783724664788975e-06
+    },
+    {
+      "method": "Newton-Raphson (MO_9)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 4,
+      "n_f_evals": 194,
+      "n_grad_evals": 5,
+      "n_hess_evals": 4,
+      "elapsed_ms": 1.535,
+      "f_val": 0.4449650209734846,
+      "f_gap": 0.0,
+      "grad_norm": 2.517061577273312e-08,
+      "dist_to_ref": 1.7551878670345532e-07
+    },
+    {
+      "method": "Marquardt (MO_9)",
+      "converged": true,
+      "stop_reason": "grad_norm <= eps1",
+      "iterations": 12,
+      "n_f_evals": 13,
+      "n_grad_evals": 13,
+      "n_hess_evals": 12,
+      "elapsed_ms": 0.547,
+      "f_val": 0.4449650209738929,
+      "f_gap": 4.082845173059013e-13,
+      "grad_norm": 8.823973088671518e-08,
+      "dist_to_ref": 9.170226764793541e-06
+    },
+    {
+      "method": "SciPy L-BFGS-B (reference)",
+      "converged": true,
+      "stop_reason": "scipy_gtol",
+      "iterations": 78,
+      "n_f_evals": 89,
+      "n_grad_evals": 89,
+      "n_hess_evals": 0,
+      "elapsed_ms": 2.95,
+      "f_val": 0.4449650209734872,
+      "f_gap": 2.609024107869118e-15,
+      "grad_norm": 8.615700665038576e-08,
+      "dist_to_ref": 0.0
+    }
+  ],
+  "evaluations": {
+    "naive_majority": {
+      "label": "Majority baseline (constant p)",
+      "theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.06969726595285307
+      ],
+      "eq_violation": 1.0,
+      "ineq_violation": 0.0,
+      "train": {
+        "log_loss": 0.6877119790398609,
+        "brier": 0.24728732638888884,
+        "accuracy": 0.5520833333333334,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "confusion_matrix": {
+          "tn": 53,
+          "fp": 0,
+          "fn": 43,
+          "tp": 0
+        }
+      },
+      "test": {
+        "log_loss": 0.681177860356781,
+        "brier": 0.24403211805555555,
+        "accuracy": 0.5833333333333334,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "confusion_matrix": {
+          "tn": 14,
+          "fp": 0,
+          "fn": 10,
+          "tp": 0
+        }
+      },
+      "test_calibration": {
+        "ece": 0.031250000000000056,
+        "bins": [
+          {
+            "bin": "[0.4, 0.6]",
+            "count": 24,
+            "mean_pred": 0.44791666666666674,
+            "frac_pos": 0.4166666666666667
+          }
+        ]
+      },
+      "test_ci_95": {
+        "log_loss": [
+          0.6376170691362478,
+          0.7247386515773141
+        ],
+        "brier": [
+          0.22233072916666666,
+          0.2657335069444444
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ],
+        "roc_auc": [
+          0.5,
+          0.5
+        ]
+      },
+      "real_8": {
+        "log_loss": 0.7508751263096338,
+        "brier": 0.27875434027777773,
+        "accuracy": 0.25,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "confusion_matrix": {
+          "tn": 2,
+          "fp": 0,
+          "fn": 6,
+          "tp": 0
+        }
+      }
+    },
+    "indan_manual": {
+      "label": "InDan manual (50/50, thr=3.5)",
+      "theta": [
+        0.15,
+        0.125,
+        0.125,
+        0.1,
+        0.175,
+        0.125,
+        0.1,
+        0.1,
+        -3.5
+      ],
+      "eq_violation": 0.0,
+      "ineq_violation": 0.0,
+      "train": {
+        "log_loss": 0.5472773048427849,
+        "brier": 0.1831259684150787,
+        "accuracy": 0.71875,
+        "precision": 0.6212121212121212,
+        "recall": 0.9534883720930233,
+        "f1": 0.7522935779816513,
+        "roc_auc": 0.8534444931987714,
+        "confusion_matrix": {
+          "tn": 28,
+          "fp": 25,
+          "fn": 2,
+          "tp": 41
+        }
+      },
+      "test": {
+        "log_loss": 0.42085095784798754,
+        "brier": 0.1319081108979099,
+        "accuracy": 0.8333333333333334,
+        "precision": 0.75,
+        "recall": 0.9,
+        "f1": 0.8181818181818182,
+        "roc_auc": 0.9214285714285714,
+        "confusion_matrix": {
+          "tn": 11,
+          "fp": 3,
+          "fn": 1,
+          "tp": 9
+        }
+      },
+      "test_calibration": {
+        "ece": 0.10134441166869543,
+        "bins": [
+          {
+            "bin": "[0.0, 0.2]",
+            "count": 5,
+            "mean_pred": 0.15437366821524012,
+            "frac_pos": 0.0
+          },
+          {
+            "bin": "[0.2, 0.4]",
+            "count": 6,
+            "mean_pred": 0.2551640544244081,
+            "frac_pos": 0.16666666666666666
+          },
+          {
+            "bin": "[0.4, 0.6]",
+            "count": 2,
+            "mean_pred": 0.5090675611702051,
+            "frac_pos": 0.5
+          },
+          {
+            "bin": "[0.6, 0.8]",
+            "count": 2,
+            "mean_pred": 0.720661363059756,
+            "frac_pos": 0.5
+          },
+          {
+            "bin": "[0.8, 1.0]",
+            "count": 9,
+            "mean_pred": 0.8522172626629021,
+            "frac_pos": 0.7777777777777778
+          }
+        ]
+      },
+      "test_ci_95": {
+        "log_loss": [
+          0.2580203194263288,
+          0.6173284138850891
+        ],
+        "brier": [
+          0.061477670626364105,
+          0.21603783863723927
+        ],
+        "f1": [
+          0.571031746031746,
+          0.9600000000000001
+        ],
+        "roc_auc": [
+          0.7851736111111112,
+          1.0
+        ]
+      },
+      "real_8": {
+        "log_loss": 0.5519609249014699,
+        "brier": 0.1935953134616899,
+        "accuracy": 0.75,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "roc_auc": 0.8333333333333334,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 2,
+          "fn": 0,
+          "tp": 6
+        }
+      }
+    },
+    "learned_unconstrained": {
+      "label": "Learned Ridge (unconstrained, MO_9)",
+      "theta": [
+        0.20599888251207796,
+        0.2397132283622895,
+        0.19730646024907963,
+        0.17196015423510655,
+        0.0263851589645598,
+        0.008367302470332233,
+        0.053884435125976876,
+        -0.024032595346845577,
+        -3.244598573370138
+      ],
+      "eq_violation": 0.12041697342742297,
+      "ineq_violation": 0.024032595346845577,
+      "train": {
+        "log_loss": 0.4185418412236504,
+        "brier": 0.13665867626658323,
+        "accuracy": 0.8125,
+        "precision": 0.7906976744186046,
+        "recall": 0.7906976744186046,
+        "f1": 0.7906976744186046,
+        "roc_auc": 0.8916191311978938,
+        "confusion_matrix": {
+          "tn": 44,
+          "fp": 9,
+          "fn": 9,
+          "tp": 34
+        }
+      },
+      "test": {
+        "log_loss": 0.3317520321236695,
+        "brier": 0.10272299974799154,
+        "accuracy": 0.875,
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1": 0.8571428571428572,
+        "roc_auc": 0.9428571428571428,
+        "confusion_matrix": {
+          "tn": 12,
+          "fp": 2,
+          "fn": 1,
+          "tp": 9
+        }
+      },
+      "test_calibration": {
+        "ece": 0.04176028048862862,
+        "bins": [
+          {
+            "bin": "[0.0, 0.2]",
+            "count": 12,
+            "mean_pred": 0.07871660247248018,
+            "frac_pos": 0.08333333333333333
+          },
+          {
+            "bin": "[0.4, 0.6]",
+            "count": 7,
+            "mean_pred": 0.5262454016924691,
+            "frac_pos": 0.5714285714285714
+          },
+          {
+            "bin": "[0.8, 1.0]",
+            "count": 5,
+            "mean_pred": 0.8738872453511733,
+            "frac_pos": 1.0
+          }
+        ]
+      },
+      "test_ci_95": {
+        "log_loss": [
+          0.19221266046778468,
+          0.5333644790839502
+        ],
+        "brier": [
+          0.05013963984687605,
+          0.18233641278659546
+        ],
+        "f1": [
+          0.6153846153846154,
+          1.0
+        ],
+        "roc_auc": [
+          0.8148015873015872,
+          1.0
+        ]
+      },
+      "real_8": {
+        "log_loss": 0.3129583320748133,
+        "brier": 0.09421330400436975,
+        "accuracy": 0.875,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.923076923076923,
+        "roc_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 1,
+          "fp": 1,
+          "fn": 0,
+          "tp": 6
+        }
+      }
+    },
+    "naive_simplex_proj": {
+      "label": "Naive simplex projection (preview)",
+      "theta": [
+        0.21976807938073187,
+        0.25348242523094344,
+        0.21107565711773354,
+        0.18572935110376046,
+        0.040154355833213716,
+        0.022136499338986152,
+        0.0676536319946308,
+        0.0,
+        -3.244598573370138
+      ],
+      "eq_violation": 0.0,
+      "ineq_violation": 0.0,
+      "train": {
+        "log_loss": 0.5513505240417945,
+        "brier": 0.18284672834996155,
+        "accuracy": 0.7395833333333334,
+        "precision": 0.6363636363636364,
+        "recall": 0.9767441860465116,
+        "f1": 0.7706422018348624,
+        "roc_auc": 0.8894251864853006,
+        "confusion_matrix": {
+          "tn": 29,
+          "fp": 24,
+          "fn": 1,
+          "tp": 42
+        }
+      },
+      "test": {
+        "log_loss": 0.3814130753410286,
+        "brier": 0.12635996400058105,
+        "accuracy": 0.8333333333333334,
+        "precision": 0.75,
+        "recall": 0.9,
+        "f1": 0.8181818181818182,
+        "roc_auc": 0.95,
+        "confusion_matrix": {
+          "tn": 11,
+          "fp": 3,
+          "fn": 1,
+          "tp": 9
+        }
+      },
+      "test_calibration": {
+        "ece": 0.12228868576800782,
+        "bins": [
+          {
+            "bin": "[0.0, 0.2]",
+            "count": 6,
+            "mean_pred": 0.07109383224320835,
+            "frac_pos": 0.0
+          },
+          {
+            "bin": "[0.2, 0.4]",
+            "count": 5,
+            "mean_pred": 0.3013069977733524,
+            "frac_pos": 0.2
+          },
+          {
+            "bin": "[0.4, 0.6]",
+            "count": 1,
+            "mean_pred": 0.4399706630030611,
+            "frac_pos": 0.0
+          },
+          {
+            "bin": "[0.6, 0.8]",
+            "count": 3,
+            "mean_pred": 0.778637392337974,
+            "frac_pos": 0.3333333333333333
+          },
+          {
+            "bin": "[0.8, 1.0]",
+            "count": 9,
+            "mean_pred": 0.913994181787688,
+            "frac_pos": 0.8888888888888888
+          }
+        ]
+      },
+      "test_ci_95": {
+        "log_loss": [
+          0.1957464188149052,
+          0.6068894770002621
+        ],
+        "brier": [
+          0.049137012229958796,
+          0.21971204246173884
+        ],
+        "f1": [
+          0.571031746031746,
+          0.9600000000000001
+        ],
+        "roc_auc": [
+          0.8358723958333334,
+          1.0
+        ]
+      },
+      "real_8": {
+        "log_loss": 0.45355396539484333,
+        "brier": 0.16722269164757117,
+        "accuracy": 0.75,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "roc_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 2,
+          "fn": 0,
+          "tp": 6
+        }
+      }
+    }
+  },
+  "real_8_predictions": [
+    {
+      "id": "fireblocks",
+      "name": "Fireblocks",
+      "split": "test",
+      "verdict_true": "buy",
+      "indan_exec": 4.8,
+      "indan_vision": 4.7,
+      "p_manual": 0.9758,
+      "p_learned_unconstr": 0.9525,
+      "p_naive_proj": 0.9908
+    },
+    {
+      "id": "bitgo",
+      "name": "BitGo",
+      "split": "train",
+      "verdict_true": "buy",
+      "indan_exec": 4.9,
+      "indan_vision": 4.4,
+      "p_manual": 0.969,
+      "p_learned_unconstr": 0.959,
+      "p_naive_proj": 0.9919
+    },
+    {
+      "id": "coinbase-custody",
+      "name": "Coinbase Custody",
+      "split": "train",
+      "verdict_true": "buy",
+      "indan_exec": 4.7,
+      "indan_vision": 3.9,
+      "p_manual": 0.9157,
+      "p_learned_unconstr": 0.926,
+      "p_naive_proj": 0.983
+    },
+    {
+      "id": "anchorage",
+      "name": "Anchorage Digital",
+      "split": "train",
+      "verdict_true": "buy",
+      "indan_exec": 4.5,
+      "indan_vision": 3.6,
+      "p_manual": 0.8399,
+      "p_learned_unconstr": 0.8754,
+      "p_naive_proj": 0.9674
+    },
+    {
+      "id": "ledger-enterprise",
+      "name": "Ledger Enterprise",
+      "split": "train",
+      "verdict_true": "buy",
+      "indan_exec": 4.0,
+      "indan_vision": 4.1,
+      "p_manual": 0.8389,
+      "p_learned_unconstr": 0.732,
+      "p_naive_proj": 0.9229
+    },
+    {
+      "id": "fordefi",
+      "name": "Fordefi",
+      "split": "train",
+      "verdict_true": "hold",
+      "indan_exec": 3.4,
+      "indan_vision": 4.6,
+      "p_manual": 0.822,
+      "p_learned_unconstr": 0.4575,
+      "p_naive_proj": 0.7861
+    },
+    {
+      "id": "dfns",
+      "name": "Dfns",
+      "split": "test",
+      "verdict_true": "hold",
+      "indan_exec": 3.6,
+      "indan_vision": 4.5,
+      "p_manual": 0.8253,
+      "p_learned_unconstr": 0.5328,
+      "p_naive_proj": 0.83
+    },
+    {
+      "id": "komainu",
+      "name": "Komainu",
+      "split": "train",
+      "verdict_true": "buy",
+      "indan_exec": 3.9,
+      "indan_vision": 3.5,
+      "p_manual": 0.637,
+      "p_learned_unconstr": 0.5953,
+      "p_naive_proj": 0.8466
+    }
+  ]
+}

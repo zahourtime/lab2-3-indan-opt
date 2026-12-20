@@ -1,0 +1,5 @@
+model,eq_viol,ineq_viol,train_logloss,test_logloss,test_brier,test_ece,test_acc,test_f1,test_roc_auc,real8_logloss,real8_acc,real8_f1,real8_roc_auc
+Majority baseline (constant p),1.0,0.0,0.6877,0.6812,0.244,0.0313,0.5833,0.0,0.5,0.7509,0.25,0.0,0.5
+"InDan manual (50/50, thr=3.5)",0.0,0.0,0.5473,0.4209,0.1319,0.1013,0.8333,0.8182,0.9214,0.552,0.75,0.8571,0.8333
+"Learned Ridge (unconstrained, MO_9)",0.120417,0.024033,0.4185,0.3318,0.1027,0.0418,0.875,0.8571,0.9429,0.313,0.875,0.9231,1.0
+Naive simplex projection (preview),0.0,0.0,0.5514,0.3814,0.1264,0.1223,0.8333,0.8182,0.95,0.4536,0.75,0.8571,1.0

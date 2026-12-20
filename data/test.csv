@@ -1,0 +1,25 @@
+id,name,source_type,archetype,category,license,audit,sla,api,mpc,multichain,policy,pqc,indan_exec,indan_vision,indan_zone,has_incident,verdict,y_buy,source_url,split
+fireblocks,Fireblocks,real,indan_real_vendor,MPC,4.3,5.0,4.9,5.0,4.9,4.9,4.8,4.0,4.8,4.7,leaders,1,buy,1,https://trust.fireblocks.com/,test
+dfns,Dfns,real,indan_real_vendor,MPC,2.2,4.0,3.9,4.6,5.0,4.2,4.5,3.9,3.6,4.5,leaders,0,hold,0,https://www.dfns.co,test
+scn-004,Scenario Profile #004 (licensed_custodian),scenario,licensed_custodian,Кастодиальный,4.22,4.82,4.92,3.8,3.18,3.49,4.34,3.85,4.46,3.62,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-005,Scenario Profile #005 (licensed_custodian),scenario,licensed_custodian,Кастодиальный,4.28,4.68,4.5,3.95,4.04,4.01,4.36,3.58,4.37,4.0,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-011,Scenario Profile #011 (licensed_custodian),scenario,licensed_custodian,Кастодиальный,4.89,4.0,4.63,3.96,3.3,3.18,4.08,3.34,4.42,3.43,challengers,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-021,Scenario Profile #021 (licensed_custodian),scenario,licensed_custodian,Кастодиальный,4.49,4.36,4.36,3.96,3.69,3.36,4.09,3.64,4.32,3.68,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-032,Scenario Profile #032 (mpc_waas_no_license),scenario,mpc_waas_no_license,MPC,2.39,4.51,3.94,3.75,4.76,4.48,4.67,4.6,3.58,4.64,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-033,Scenario Profile #033 (mpc_waas_no_license),scenario,mpc_waas_no_license,MPC,1.54,4.64,3.85,4.85,4.45,4.78,4.93,4.04,3.55,4.55,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-040,Scenario Profile #040 (mpc_waas_no_license),scenario,mpc_waas_no_license,MPC,2.09,4.37,4.39,4.07,4.79,4.03,4.69,3.9,3.63,4.4,leaders,0,buy,1,synthetic://indan-scenario-stress-test,test
+scn-044,Scenario Profile #044 (mpc_waas_no_license),scenario,mpc_waas_no_license,MPC,1.82,4.19,3.54,4.45,4.71,4.7,4.36,4.38,3.37,4.57,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-051,Scenario Profile #051 (incident_degraded),scenario,incident_degraded,Кастодиальный,3.41,2.65,2.67,3.78,3.91,3.93,3.45,4.02,3.11,3.84,visionaries,1,hold,0,synthetic://indan-scenario-stress-test,test
+scn-057,Scenario Profile #057 (incident_degraded),scenario,incident_degraded,Кастодиальный,2.52,3.37,1.99,2.81,4.09,3.77,2.99,3.75,2.66,3.72,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-060,Scenario Profile #060 (incident_degraded),scenario,incident_degraded,Кастодиальный,3.22,3.46,1.57,3.53,3.49,4.57,3.21,3.85,2.93,3.78,visionaries,1,buy,1,synthetic://indan-scenario-stress-test,test
+scn-061,Scenario Profile #061 (incident_degraded),scenario,incident_degraded,Кастодиальный,2.82,3.24,2.9,3.29,2.77,3.64,2.85,2.95,3.04,3.04,niche,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-062,Scenario Profile #062 (incident_degraded),scenario,incident_degraded,Кастодиальный,3.57,2.89,1.2,3.84,3.85,3.29,2.64,3.48,2.86,3.39,niche,1,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-066,Scenario Profile #066 (incident_degraded),scenario,incident_degraded,Кастодиальный,3.69,2.63,2.34,3.34,3.03,2.87,3.64,2.94,3.02,3.09,niche,1,hold,0,synthetic://indan-scenario-stress-test,test
+scn-067,Scenario Profile #067 (incident_degraded),scenario,incident_degraded,Кастодиальный,2.05,2.4,1.93,4.18,3.86,4.03,2.73,2.6,2.53,3.42,niche,1,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-073,Scenario Profile #073 (immature_experimental),scenario,immature_experimental,Экспериментальный,1.26,2.32,1.93,2.26,4.38,3.67,2.01,4.29,1.89,3.71,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-077,Scenario Profile #077 (immature_experimental),scenario,immature_experimental,Экспериментальный,1.24,2.19,1.92,2.46,3.92,4.24,3.82,4.2,1.89,4.04,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-085,Scenario Profile #085 (immature_experimental),scenario,immature_experimental,Экспериментальный,1.61,1.92,2.36,2.64,4.01,4.49,2.82,4.54,2.08,4.0,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-090,Scenario Profile #090 (immature_experimental),scenario,immature_experimental,Экспериментальный,1.28,3.01,2.09,2.17,4.34,3.7,2.13,4.45,2.09,3.76,visionaries,0,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-092,Scenario Profile #092 (immature_experimental),scenario,immature_experimental,Экспериментальный,1.8,2.47,2.36,2.92,3.7,3.22,3.22,4.35,2.33,3.61,visionaries,1,avoid,0,synthetic://indan-scenario-stress-test,test
+scn-094,Scenario Profile #094 (boundary_mixed),scenario,boundary_mixed,Аппаратный,3.63,3.84,3.29,3.93,4.13,2.95,3.59,2.68,3.66,3.44,challengers,1,buy,1,synthetic://indan-scenario-stress-test,test
+scn-110,Scenario Profile #110 (boundary_mixed),scenario,boundary_mixed,Аппаратный,4.22,4.48,2.6,3.33,4.52,3.42,3.15,3.36,3.7,3.74,leaders,1,hold,0,synthetic://indan-scenario-stress-test,test
